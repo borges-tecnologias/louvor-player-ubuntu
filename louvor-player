@@ -1,0 +1,13 @@
+#!/usr/bin/python3
+"""Inicia o Louvor Player (instalado em /usr/lib/louvor-player ou rodando da pasta do projeto)."""
+import os
+import sys
+
+for base in (os.path.dirname(os.path.realpath(__file__)), "/usr/lib/louvor-player"):
+    if os.path.isdir(os.path.join(base, "louvorplayer")):
+        sys.path.insert(0, base)
+        break
+
+from louvorplayer.app import main  # noqa: E402
+
+sys.exit(main())

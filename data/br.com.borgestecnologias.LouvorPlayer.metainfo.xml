@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>br.com.borgestecnologias.LouvorPlayer</id>
+  <name>Louvor Player</name>
+  <summary>Tocador de louvores com músicas offline e tempo de oração</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <developer id="br.com.borgestecnologias"><name>Borges Tecnologias</name></developer>
+  <description>
+    <p>Louvor Player para Ubuntu, ligado ao servidor play.israelborges.com.br.</p>
+    <ul>
+      <li>Músicas salvas no computador para ouvir sem internet</li>
+      <li>Download do MP3 para a pasta Downloads</li>
+      <li>Tempo de oração, Orar juntos, Modo Culto e Modo Carro</li>
+      <li>Controles no painel de mídia do Ubuntu e nas teclas de mídia</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">br.com.borgestecnologias.LouvorPlayer.desktop</launchable>
+  <url type="homepage">https://play.israelborges.com.br</url>
+  <releases>
+    <release version="1.0.7" date="2026-12-18"/>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>

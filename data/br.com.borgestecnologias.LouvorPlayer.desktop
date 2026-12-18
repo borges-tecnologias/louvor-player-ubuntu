@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Louvor Player
+GenericName=Tocador de louvores
+Comment=Ouça louvores, salve músicas para ouvir offline, baixe o MP3 e acompanhe seu tempo de oração
+Exec=louvor-player %U
+Icon=br.com.borgestecnologias.LouvorPlayer
+Terminal=false
+Categories=AudioVideo;Audio;Player;Music;
+Keywords=louvor;música;musica;gospel;oração;oracao;culto;player;mp3;
+StartupNotify=true
+StartupWMClass=br.com.borgestecnologias.LouvorPlayer
+SingleMainWindow=true
+DBusActivatable=false
